@@ -7,7 +7,7 @@ Culture
 2. team standard
 3. management style
 
-Infrastructure automation, continuous delivery, reliability engineering
+(The three pillars of DevOps) Infrastructure automation, continuous delivery, reliability engineering
 
 Common tools and practices
 
@@ -15,7 +15,7 @@ Moves from cloud to containers, to serverless architectures
 
 Information security
 
-## 1. DevOps Basics
+## Chapter 1. DevOps Basics
 
 ### What is DevOps?
 
@@ -75,9 +75,34 @@ The five most prevalent DevOps methodologies:
 
 ### 10 practices for DevOps success
 
-10. Incident Command System
+10. Incident Command System (???)
+9. Developers On Call
+8. Public Status Pages
+7. Blameless Postmortems
+6. Embedded Teams
+5. The Cloud
+4. Andon Cords
+3. Dependency Injection
+2. Blue/Green Deployment
+1. Chaos Monkey (???)
 
+### DevOps tools: The cart or the horse?
 
-## 8. 
+... the DevOps toolchain. There's not a single tool that will do everything you need. What you want is a series of tools that can be composed into a toolchain to address your needs.
+
+Also, keep in mind that every tool you implement has a logistics tail. That's a fancy way of saying it has an ongoing cost. It may cost money, but even if it doesn't have a list price, people in your department have to spend the time to learn it, and it's another application itself that needs maintenance, upgrades, etc.
+
+#### Tool Criteria 
+1. Programmable
+2. Verifiable
+3. Well behaved
+
+## Chapter 2. DevOps: A Culture Problem
+
+### The IT crowd and the coming storm
+
+...
+
+## Chapter 8. 
 
 ## Conclusion
