@@ -101,6 +101,34 @@ Also, keep in mind that every tool you implement has a logistics tail. That's a 
 
 ### The IT crowd and the coming storm
 
+### Use your words
+
+#### Blameless Postmortems
+1. A description of the incident
+2. A description of the root cause
+3. How the incident was stabilized or fixed.
+4. A timeline of events including all actions taken to resolve the incident
+5. How the incident affected customers
+6. Remediations and corrective actions.
+
+#### Transparent Uptime
+1. Admit Failure
+2. Sound Like A Human
+3. Have A Communication Channel
+4. Above All Else, Be Authentic
+
+### Do unto others
+
+## Chapter 3. The Building Blocks of DevOps
+
+## Chapter 4. Infrastructure Automation
+
+## Chapter 5. Continuous Delivery
+
+## Chapter 6. Reliability Engineering
+
+## Chapter 7. Additional DevOps Resources
+
 ...
 
 ## Chapter 8. 
