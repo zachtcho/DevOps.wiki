@@ -7,7 +7,7 @@ Culture
 2. team standard
 3. management style
 
-(The three pillars of DevOps) Infrastructure automation, continuous delivery, reliability engineering (Ch.4, 5, 6)
+(The three pillars of DevOps; 3 practices (Ch.3)) Infrastructure automation, continuous delivery, reliability engineering (Ch.4, 5, 6)
 
 Common tools and practices
 
@@ -170,9 +170,89 @@ Plan => Do => Check => Act =>
 
 ### DevOps building block: Lean
 
+#### 7 Principles of Lean Software Development
+1. Eliminate waste 
+2. Amplify learning
+ 3. Decide as late as possible
+4. Deliver as fast as possible 
+5. Empower the team
+6. Build integrity in
+7. See the whole
+
+
+Muda: work that absorbs resources but adds no value
+Muri: unreasonable work imposed on workers and machines
+Mura: work coming in unevenly instead of a constant or regular flow
+
+#### The Seven Wastes (Muda) of Lean Software
+Waste #1 - Partially Done Work 
+Waste #2 - Extra Features
+ Waste #3 - Relearning 
+Waste #4 - Handoffs 
+Waste #5 - Delays 
+Waste #6 - Task Switching
+ Waste #7 - Defects
+
+#### Build-Measure-Learn
+1. Build the minimum viable product
+2. Measure the outcome and the internal metrics
+3. Learn about your problem and your solution
+4. Repeat. Go deep where it's needed
+
+Value Stream Mapping, where you analyze the entire pathway of value creation, and understand what exact value's added where, how long it takes, and where waste resides in that pathway.
+
+CAMS + Lean => CALMS
+
 ### ITIL, ITSM, and the SDLC
 
+...that's people first and that doesn't introduce waste or bottlenecks into the value stream in the name of standards or best practices.
+
+ITSM: IT Service Management
+
+ITIL: Information Technology Infrastructure Library, the first ITSM framework (other frameworks, like COBIT...)
+(2001: ITILv2, 2007: ITILv3, 2011: ITILv3 update as ITIL 2011)
+
+#### ITIL phases
+1. Service strategy
+2. Service design
+3. Service transition
+4. Service operation
+
 ## Chapter 4. Infrastructure Automation
+
+### Infrastructures as code
+
+AWS CloudFormation
+
+### Golden image to foil ball
+
+#### Configuration management
+* Provisioning, is the process of making a server ready for operation. Including hardware, OS, system services, and network connectivity.
+* Deployment is the process of automatically deploying and upgrading applications on a server.
+* Orchestration, is the act of performing coordinated operations across multiple systems.
+* Configuration management itself is an over arching term, dealing with change control of system configuration after initial provisioning. But it's also often applied to maintaining and upgrading applications and application dependencies.
+(There are also a couple important terms describing how tools approach configuration management)
+* Imperative, also known as procedural. This is an approach where commands desired to produce a state are defined and then executed.
+* Declarative, also known as functional. This is an approach where you define the desired state, and the tool converges the existing system on the model.
+* Idempotent. This is the ability to execute the CM procedure repeatedly. And end up in the same state each time.
+* Self service, is the ability for an end user to kick off one of these processes without having to go through other people.
+
+CFEngine, Puppet, Chef DSL
+Capistrano, Ad Hoc code...
+Ghost, Common?, Tivoli, HP
+Ansible, SaltStack
+Rundeck
+
+Golden Image or Foil Ball by Luke Kanies.
+
+#### A variety of orchestrated deployment techniques
+* Canery (Staged) deployment pattern: you upgrade one server in a fleet, and see how it works before upgrading the rest.
+* Blue Green Deployments: Where you have two identical environments. One of which is production, and one of which is staging. New code is put under the staging environments. And then the two environments are swapped.
+* Cluster immune system deployment
+
+### Immutable deployment
+
+### Your infrastructure toolchain
 
 ## Chapter 5. Continuous Delivery
 
