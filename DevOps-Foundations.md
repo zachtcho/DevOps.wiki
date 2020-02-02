@@ -252,6 +252,16 @@ Golden Image or Foil Ball by Luke Kanies.
 
 ### Immutable deployment
 
+Azure resource management templates
+
+... In the container world, this is becoming even more customary, and is called immutable infrastructure for systems, and immutable delivery for apps.
+
+Maven
+
+Apache Hadoop, ZooKeeper
+
+Container orchestration tools, like Mesos, and Kubernetes. There are also newer stabs at traditional CMDBs, like Tumblr's Collins project.
+
 ### Your infrastructure toolchain
 
 ## Chapter 5. Continuous Delivery
