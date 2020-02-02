@@ -166,6 +166,8 @@ Plan => Do => Check => Act =>
 
 ### DevOps building block: Agile
 
+(DevOps Manifesto)
+
 ### DevOps building block: Lean
 
 ### ITIL, ITSM, and the SDLC
