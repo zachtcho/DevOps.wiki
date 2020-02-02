@@ -264,6 +264,20 @@ Container orchestration tools, like Mesos, and Kubernetes. There are also newer 
 
 ### Your infrastructure toolchain
 
+Terraform, Ubuntu's Juju... (refer to handout)
+
+To configure machines running in their environment - using tools like Chef, Puppet, Ansible, Salt, or CFEngine can help you accomplish this.
+
+(linter) Ruby linter, Rubocop; Chef specific linter Foodcritic
+(unit testing) Chefspec
+(full integration testing) KitchenCI
+(CMDB) Ohai, Ohai profile
+(Services Directory Tools) etcd, ZooKeeper, Consul
+
+(Docker Platform - Orchestration of containers) Docker Swarm, Google Kubernetes, Mesos
+(Private Container Services) Rancher, Google Cloud Platform, Amazon ECS
+Habitat
+
 ## Chapter 5. Continuous Delivery
 
 ## Chapter 6. Reliability Engineering
