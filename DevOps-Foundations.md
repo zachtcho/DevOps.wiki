@@ -2,6 +2,8 @@
 
 ## Introduction
 
+### Welcome
+
 Culture
 1. team process
 2. team standard
@@ -280,12 +282,102 @@ Habitat
 
 ## Chapter 5. Continuous Delivery
 
+### Small + fast = better
+
+* Continuous Integration is the practice of automatically building and unit testing the entire application frequently. Ideally on every source code check in.
+* Continuous Delivery is the additional practice of deploying every change to a production like environment, and performing automated integration and acceptance testing.
+* Continuous Deployment extends this, to where every change goes through full enough automated testing. That it's deployed automatically to production.
+
+Continuous Delivery has the following benefits:
+1. Time to market goes down
+2. Quality increases not decreases
+3. Limits your Work In Progress
+4. Shortens lead times for changes
+5. Improves Mean Time To Recover (MTTR)
+
+### Continuous integration practices
+
+Continuous Delivery:
+Code => Build => Unit Tests => Code Validation => Packaging => Artifact (?)
+
+(看起來，重點是：把 task 切成有價值的獨立 sub-tasks)
+
+To successfully perform Continuous Integration:
+1. Builds should pass the coffee test (< 5 minutes)
+2. Commit really small bits
+3. Don’t leave the build broken
+4. Use a trunk based development flow (branch-based vs. trunk-based)
+5. Don't allow flaky tests, fix them!
+6. The build should return a status, a log, and an artifact
+
+### The continuous delivery pipeline
+
+To successfully perform Continuous Delivery:
+1. Only build artifacts once
+2. Artifacts should be immutable
+3. Deployment should go to a copy of production before going into production
+4. Stop deploys if it a previous step fails
+5. Deployments should be idempotent (等冪。In other words, redeploying should leave your system in the same state.)
+
+Once you've planned out your CD pipeline, trace a single code change through it and answer these two questions:
+1. Are you able to audit a single change and trace it through the whole system? This is going to be called your cycle.
+2. And how fast can you move that single change into production? This is your overall cycle time. (Focus on cycle time.)
+
+### The role of QA
+
+#### Types of Testing:
+* Unit Testing
+* Code Hygiene (...the sum of the best practices from your development community for the particular language or framework that you're using. It is usually accomplished through linters, formatters, banned functions checks)
+* Integration Testing
+* TDD / BDD /ATDD (The flow with Test-Driven Development is that you start with the desired outcome written as a test. You then write code to pass the test, and then you rinse, wash, and repeat. Behavior-Driven Development: work with the business stakeholder to describe the desired business functionality and expresses the test in a DSL that is pretty close to the English language. Acceptance-Test-Driven Development finds scenarios from the end users' perspective. You write automated tests with examples of these use cases, and then running them repeatedly while the code is being developed.)
+* Infrastructure Testing (...starting up a host and running the configuration management code, running all the tests, and then turning it all off.)
+* Performance Testing (dedicated performance test: load tests, stress tests, soak tests, and spike tests.)
+* Security Testing (...as a simulated attack test)
+
+For item 1~4, 3 strategies to deal with slow test for not break 5-minute coffee rule:
+1. Use nonblocking tests in your pipeline
+2. Use time-scheduled testing (aka a nightly testing suite)
+3. Use monitoring to accomplish some test goals
+
+### Your CI toolchain
+
+The idea of a pipeline is a series of phases each backed by a specific tool. - Let's look at the six key phases for continuous delivery and the tooling that's associated with it. The key areas are:
+* Version Control (Git, GitHub, BitBucket)
+* CI Systems (Jenkins, GoCD, Bamboo, TeamCity, TravisCI, CircleCI)
+* Build (Make/Rake, Maven, Gulp, Packer)
+* Test (unit testing: Junit... ; code hygiene: golint/gofmt, RuboCop; integrate testing: Robot, Protractor, Cucumber, (Selenium for UI testing), Sauce Labs, infrastructure testing: KitchenCI; performance testing: ApacheBench, JMeter; security testing: outside end - Galen(?), Mitten(?), code inspection - Brakeman(?); Vagrant, Otto, Docker Compose)
+* Artifact repository (Artifactory, Nexus, Docker Hub, AWS S3
+* Deployment (Rundeck, UrbanCode, ThoughtWorks, Deployinator)
+(Refer to handout)
+
 ## Chapter 6. Reliability Engineering
+
+### Engineering doesn't end with deployment
+
+### Design for operation: Theory
+
+### Design for operation: Practice
+
+### Operate for design: Metrics and monitoring
+
+### Operate for design: Logging
+
+### Your SRE toolchain
 
 ## Chapter 7. Additional DevOps Resources
 
-...
+### Unicorns, horses, and donkeys, oh my
 
-## Chapter 8. 
+### The 10 best DevOps books you need to read
+
+### Navigating the series of tubes
+
+## Chapter 8. The Future of DevOps
+
+### Cloud to containers to serverless solutions
+
+### The rugged frontier of DevOps: Security
 
 ## Conclusion
+
+### Next steps: Am I a DevOp now?
