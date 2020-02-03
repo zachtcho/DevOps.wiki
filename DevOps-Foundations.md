@@ -403,9 +403,66 @@ The general approach however, is make sure you have operational expertise incorp
 
 ### Operate for design: Metrics and monitoring
 
+How complex systems fail?
+
+#### The 6 Monitoring Areas
+1. Service Performance and Uptime
+2. Software Component Metrics
+3. System Metrics
+4. App Metrics
+5. Performance 
+6. Security
+
+#### 5. Performance
+RUM (Real User Monitoring)
+* Linting
+* Code formatting
+* Banned function checks
+
+#### 6. Security (monitoring)
+4 keys areas:
+1. System (bad TTL, SSL settings; open ports and services...)
+2. Application (XSS, SQL injection...)
+3. Custom events in application (password resets, invalid logins, new account creation...)
+4. Anomalies (HTTP 401s, Access stems from irregular IP segments...)
+
+Overmonitoring
+
 ### Operate for design: Logging
 
+#### The 5 Ws of logging
+* What happened
+* When it happened
+* Where did it happen
+* Who was involved
+* Where the entity came from
+
+Logging can be used for lots of purposes, ranging from audit to forensics to trouble shooting, resource management, to intrusion detection to user experience.
+
+One of the first goals in any environment is centralized logging. Sending all the logs, via syslog or store and forward agents, to a centralized location, that's key but how you do it is important.
+
+#### 5 principles
+1. Do not collect log data if you never plan to use it.
+2. Retain log data for as long as it's conceivable that it could be used.
+3. Log all you can, but alert only on what you must respond to. (Clearly define your log levels, error, warn, info...)
+4. Don't try to make your logging more available or more secure than your production stack.
+5. Logs change.
+
+... monitoring, metrics, and logging are three feedback loops that bring operations back into design. (Remember, the other processes that can create feedback loops, such as incident command system, blameless postmortems, and transparence uptimes, which we've discussed elsewhere in the course.)
+
 ### Your SRE toolchain
+
+#### Monitoring
+SaaS monitoring: Pingdom, Datadog, Netuitive, Ruxit, Librato, New Relic, AppDynamics
+Open source monitoring: statsd, ganglia, graphite, and grafana; InfluxDB, OpenTSDB, metrics.dropwizard.io
+
+#### Metrics
+Icinga, Sensu, Nagios, Prometheus, Sysdig
+
+#### Logging
+Splunk, SumoLogic, Logentries, ELK Stack
+
+??? PagerDuty, VictorOps, Flapjack, StatusPage, Rerun, Rundeck
 
 ## Chapter 7. Additional DevOps Resources
 
