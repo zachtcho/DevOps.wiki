@@ -354,9 +354,52 @@ The idea of a pipeline is a series of phases each backed by a specific tool. - L
 
 ### Engineering doesn't end with deployment
 
+... it's increasingly rare for outages and production problems to be caused by the infrastructure. ... it's not an exaggeration to say that 90% of production issues are software problems. ... But in traditional IT when reliability, performance, or security are mentioned they sometimes can get referred to as non-functional requirements. ... many product managers don't even consider them to be part of their responsibility.
+
+#### Key success metrics
+* Deployment frequency
+* Lead time for changes
+* Change failure rate
+* MTTR
+(* MTBF)
+
+Patrick Debois identified four key areas of DevOps:
+* extending delivery to production
+* extending feedback from operations to development
+* embedding development (knowledge) into operations
+* embedding operations (knowledge) into development
+
+=> design for operation, and operate for design
+
 ### Design for operation: Theory
 
+(Refer to handout)
+Release It!
+* application first approach
+* integration points is the number one cause of issues in an architecture
+* cascading failure based on an issue with an integration point is the number one threat to stability in a layered architecture...
+* circuit breaker functionality
+
+12factor.net
+Factorish GitHub project
+
+... dev comes from school, ops comes from the street. Developers tend to come from comp sci backgrounds, but a lot of system administrators are self taught, and so brushing up on theory is very important.
+
 ### Design for operation: Practice
+
+Operations experience:
+
+#### 1. The hard truth is that all systems fail.
+Approach: deliberate adversary; example: Chaos Monkey
+"If it hurts, do it more often." The best way to avoid failure, is to fail constantly.
+Many new architectures avoid the trap of single points of failure, by replicating everything. Cassandra (a big data solution)...
+
+#### 2. Performance
+code profiler
+application performance management (APM) tool
+The general approach however, is make sure you have operational expertise incorporated into the development phase of your product, and that you design in performance and availability from the beginning.
+
+#### 3. Maintenance
 
 ### Operate for design: Metrics and monitoring
 
