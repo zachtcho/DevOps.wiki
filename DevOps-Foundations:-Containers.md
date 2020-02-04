@@ -249,7 +249,22 @@ Run Docker image
 
 ### Container applications
 
+* Myth one, just throw everything in a container and move it to the cloud. It's much more for moving into the cloud.
+* Myth two, containers are not secure.
+* Myth three, to secure containers you must run in a VM.
+* Myth four, containers simplify deployments.
+
 ### Container application, example 1
+
+* CI/CD automation
+* Autoscaling microservices architectures
+* Containers as a Service (CaaS)
+* Hybrid cloud architecture (portability)
+* Application migration
+* Cost optimization
+
+Use Case: CI/CD Pipelines
+![CI/CD Pipelines](https://github.com/zachtcho/DevOps/blob/master/CICD%20Pipelines.png)
 
 ### Container application, example 2
 
