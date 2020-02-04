@@ -41,6 +41,34 @@ Containers are just another way to deploy applications. So, it's a development p
 
 ### Containers vs. virtual machines
 
+While a virtual machine is something that'll actually contain an application. It'll contain storage. It'll contain infrastructure. Where containers really kind of focus more on the application level.
+
+<table>
+  <tr>
+    <td>Value</td><td>Containers</td><td>Virtual Machines</td>
+  </tr>
+  <tr>
+    <td>Boot speed</td><td>V</td><td></td>
+  </tr>
+  <tr>
+    <td>Footprint size</td><td>V</td><td></td>
+  </tr>
+  <tr>
+    <td>Maturity</td><td></td><td>V</td>
+  </tr>
+  <tr>
+    <td>Security</td><td></td><td>V</td>
+  </tr>
+  <tr>
+    <td>Easy of patching</td><td>V</td><td></td>
+  </tr>
+  <tr>
+    <td>Developer Agility</td><td>V</td><td></td>
+  </tr>
+</table>
+
+Containers within VMs give you the best of both worlds!
+
 ### Container basics
 
 ### Basic container architecture
@@ -55,7 +83,29 @@ Containers are just another way to deploy applications. So, it's a development p
 
 ## Chapter 2. Fundamentals of Container Building
 
+### Building new applications using containers
+
+### Moving existing applications to containers
+
+### Step 1: Plan your containerized applications
+
+### Step 2: Basics of container design
+
+### Step 3: Consider data
+
+### Step 4: The build
+
+### Step 5: Consider deployment and operations
+
+### Use case: Building a container for the first time
+
 ## Chapter 3. Leveraging Container Fundamentals
+
+### Container applications
+
+### Container application, example 1
+
+### Container application, example 2
 
 ## Chapter 4. Where to Next?
 
