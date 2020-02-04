@@ -74,7 +74,36 @@ Cons: Additional overhead; Slight performance hit
 
 ### Container basics
 
+* Containers approach software development differently.
+* It's not about managing the application development process.
+* It's about structure and deployment.
+
+Old way
+* Inefficient use of resources
+* Solving same problems over and over
+* Patching nightmare
+* High overhead on management and ops
+
+New way (pack the binary/lib your applications need into a "Platform")
+* Bring your own technologies
+* Standardize
+* Portability
+* Roll your own PaaS
+
+Layered Approach
+* Containers use union file systems and independent layers.
+* There is no overlap with files from other containers.
+* Operating systems, applications, and libraries all reside in the container layer.
+* Layers are cached for fast building.
+
 ### Basic container architecture
+
+* Containers are isolated, and an instance of the OS runs within a container as well as the applications.
+* However, they do share some resources.
+
+(The diagrams: Container Reference Architecture vs. Container Ecosystem)
+
+
 
 ### Container standards that matter
 
