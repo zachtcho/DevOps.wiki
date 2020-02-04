@@ -1,5 +1,7 @@
 # DevOps Foundations
 
+(By: James Wickett and Ernest Mueller; Released Nov 22, 2016)
+
 ## Introduction
 
 ### Welcome
