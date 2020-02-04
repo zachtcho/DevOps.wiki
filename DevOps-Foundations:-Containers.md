@@ -268,17 +268,64 @@ Use Case: CI/CD Pipelines
 
 ### Container application, example 2
 
+Use Case: Autoscaling Highly Available Architectures
+
 ## Chapter 4. Where to Next?
 
 ### Understanding the standards
 
+Docker leads the pack for today. (But it is not the only game in town.)
+A robust ecosystem is needed.
+
 ### Understanding the tools
+
+(A fool with a tool, is still a fool.)
+
+#### Growing List of Tools
+* Amazon ECS
+* Azure Container Service
+* Cloud Foundry's Diego
+* CoreOS fleet
+* Docker Swarm
+* Google Container Engine
+* Kubernetes
+* Mesosphere Marathon
+* Cloud Native Computing Foundation
 
 ### Understanding the process
 
+* Focus on people and process
+* Look at organizational patterns
+
+#### Organizational Patterns
+1. shared responsibility (Ops and Dev)
+2. centralized control (Ops)
+3. decentralized control (Dev or CCT)
+
 ### Understanding the skills
+
+* Docker is developer focused.
+* Architecture and design skills are needed.
+* Cloud focus is helpful.
+
+#### Docker Skills
+* Developers
+* Architects
+* Operators
+* DevOps
+* Security
+* Data
+* Management
+* Governance
 
 ## Conclusion
 
 ### Next steps
 
+* Determine if containers are right for you
+* Consider your applications and use of data
+* Consider your use of cloud computing
+* Consider what's important to your enterprises
+* Do a POC
+* Learn all you can before moving forward
+* Don't get bogged down with the tools
