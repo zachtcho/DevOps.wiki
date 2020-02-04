@@ -103,7 +103,9 @@ Layered Approach
 
 (The diagrams: Container Reference Architecture vs. Container Ecosystem)
 
+![Container Reference Architecture](https://github.com/zachtcho/DevOps/blob/master/ContainerReferenceArchitecture.png)
 
+![Container Ecosystem](https://github.com/zachtcho/DevOps/blob/master/ContainerEcosystem.png)
 
 ### Container standards that matter
 
