@@ -3,6 +3,7 @@
 ## Why is the enterprise level different?
 
 Use the common tools.
+
 Culture!
 
 ## The role of corporate culture
@@ -13,6 +14,7 @@ Culture!
 * tool
 
 Change processes and behaviors.
+
 Continuously reinvent your culture.
 
 ### Cultural Evolution Model (by Frederic Laloux)
@@ -36,8 +38,11 @@ KPI (metrics)
 ## Transformation is a continual process
 
 As-Is => To-Be (doesn't work)
+
 Continuous Improvement (Plan, Do, Check, Act)
+
 When Plan, define measures
+
 When Act, need discipline and flexibility
 
 ## Containers vs. virtual machines
@@ -63,20 +68,20 @@ Flexibility and Modularization
 * Extend architecture when needed
 * Add-ons
 
-Registration
-Service Discovery
-Persistent Storage
-Application Upgrades and Downgrades
-Maintenance
+* Registration
+* Service Discovery
+* Persistent Storage
+* Application Upgrades and Downgrades
+* Maintenance
 
-Logging and Monitoring
-Secrets Management
-Community
+* Logging and Monitoring
+* Secrets Management
+* Community
 
 KubeCon conference
 
 ## Other implementations
 
-Mesos (larger enterprises, need ops team)
-Docker Swarm (startups and medium-size companies, greenfield projects, developer-driven team)
-Rancher (smaller team, developer-driven)
+* Mesos (larger enterprises, need ops team)
+* Docker Swarm (startups and medium-size companies, greenfield projects, developer-driven team)
+* Rancher (smaller team, developer-driven)
