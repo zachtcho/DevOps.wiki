@@ -468,15 +468,70 @@ Splunk, SumoLogic, Logentries, ELK Stack
 
 ### Unicorns, horses, and donkeys, oh my
 
+There are three conferences that I highly recommend, DevOpsDays, Velocity, and DevOps Enterprise Summit (DOES).
+
+There's technology-specific events like ChefConf (and PuppetConf?) or AWS re:Invent.
+There's events like Monitorama, Surge, Scale, Structure. They all focus on certain aspects of DevOps.
+And other conferences now have a DevOps track like RSA and GlassCon in the security space.
+devopsconferences.org
+User groups: check meetup.com and ask around. There are DevOps and other related meetups in many cities.
+
 ### The 10 best DevOps books you need to read
 
+(Refer to handout)
+10. The Visible Ops
+9. Continuous Delivery
+8. Release It!
+7. Effective DevOps
+6. Lean Software Development: An Agile Toolkit
+5. Web Operations
+4. The Practice of Cloud System Administration
+3. The DevOps Handbook - How to create world-class agility, reliability, and security in technology organizations.
+2. Leading the Transformation
+1. The Phoenix Project
+
 ### Navigating the series of tubes
+
+Twitter is the most active social network, DevOps wise, so I'll mention important Twitter handles as I go.
+
+The best single source is pretty old-school. It's an email newsletter. DevOps Weekly (devopsweekly.com) is a great weekly email newsletter...
+
+As for general purpose websites... I'd say the primary one is devops.com, an aggregator site run by Alan Shimel...
+There's a couple other generic tech aggregators with DevOps channels like DZone and InfoQ.
+
+Podcast: devopscafe.org , theshipshow.com , arresteddevops.com , foodfightshow.com (Chef-centric) , devopsmastery.com
+
+blogs: kitchensoap.com , itrevolution.com/devops-blog , dev2ops.org , continuousdelivery.com/blog , Stochastic Resonance: goo.gl/B6dN0s , jedi.be/blog , morethanseven.net , theagileadmin.com (講師本人)
 
 ## Chapter 8. The Future of DevOps
 
 ### Cloud to containers to serverless solutions
 
+Public cloud is a cloud that someone else builds and operates.
+Private cloud is one you build out and host in your own corporate data center.
+Hybrid cloud is the common practice of using some mix of these.
+
+Basically, you bundle the app and its dependencies into a container and use that as the deployable artifact.
+In cloud, new servers show up every day and take five minutes to provision. Now containers show up every couple minutes and take seconds to provision.
+Just as cloud is a forcing function to adopt config management, containers are making orchestration and microservice patterns necessary.
+We also find ourselves moving towards the immutable infrastructure deployment pattern with Docker.
+The complexity of many config management systems has become a drag on agility. Docker containers are more composable and allow greater independence.
+
+People aren't done fighting about the definition of server-less yet, it's also known as functions as a service (FaaS) or nanocompute...
+Martin Fowler explains them as instead of relying on long-running virtual machines, server-less applications are invoked and provisioned as they're called and are de-provisoined afterwards. - AWS Lambda, Firebase, and Google Cloud Function are examples of server-less architectures.
+
 ### The rugged frontier of DevOps: Security
+
+The Rugged Manifesto
+... deputizing a security champion in each group.
+
+compliance auditors need to understand the system - defined automation vs. discover-based auditing
+
+continuous delivery - DevOps Audit Defense Toolkit
+
+In CICD we move security testing from the end of the cycle to the left. There  are four key areas: software supply chain, security regression testing, environment validation, and attack testing.
+
+Continuous Audit
 
 ## Conclusion
 
