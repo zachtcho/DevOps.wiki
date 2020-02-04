@@ -67,7 +67,10 @@ While a virtual machine is something that'll actually contain an application. It
   </tr>
 </table>
 
-Containers within VMs give you the best of both worlds!
+
+Containers within VMs give you the best of both worlds:
+Pros: Increase security; Data protection; Standard
+Cons: Additional overhead; Slight performance hit
 
 ### Container basics
 
